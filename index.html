@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Açaí - Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="store-info">
+            <img src="img/Logotipo para loja de açai roxo simples (1).png" alt="Logo do Açaí" class="logo">
+            <div class="store-details">
+                <h1>Açaí do Kauk</h1>
+                <p>O melhor açaí da região!</p>
+                <div class="status open">
+                    <i class="fas fa-clock"></i> Aberto
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="social-links">
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Bem-vindos!</h2>
+            <p>Olá! Você está no açaí do Kauã. Seja bem-vindo! Para melhor te atender, faça seu pedido pelo menu digital.</p>
+            <div class="order-type">
+                <button class="order-type-btn" data-type="No local"><i class="fas fa-store"></i> No local</button>
+                <button class="order-type-btn active" data-type="Retirada"><i class="fas fa-shopping-bag"></i> Retirada</button>
+                <button class="order-type-btn" data-type="Delivery"><i class="fas fa-motorcycle"></i> Delivery</button>
+            </div>
+        </section>
+
+        <nav class="categories">
+            <button class="category-btn active" data-category="turbinados">Açais Turbinados</button>
+            <button class="category-btn" data-category="monte-o-seu">Monte o Seu</button>
+            <button class="category-btn" data-category="barcas">Barcas de Açaí</button>
+            <button class="category-btn" data-category="mousse">Açaí com Mousse</button>
+            <button class="category-btn" data-category="vitaminas">Vitaminas</button>
+            <button class="category-btn" data-category="bebidas">Bebidas</button>
+        </nav>
+
+        <div id="menu-container">
+            <section class="menu-category active" id="turbinados"><h3>Açais Turbinados</h3><div class="menu-item" onclick="openModal('Turbinado Morango com Ninho', 22.50)"><img src="img/Turbinado Morango com Ninho.jpg" alt="Açaí Morango com Ninho"><div class="item-info"><h4>Turbinado Morango com Ninho</h4><p>Açaí, creme de ninho, morangos, leite em pó e leite condensado.</p><span>A partir de R$ 22,50</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Turbinado Prestígio', 21.50)"><img src="img/Turbinado Prestígio.jpg" alt="Açaí Prestígio"><div class="item-info"><h4>Turbinado Prestígio</h4><p>Açaí, creme de chocolate, coco ralado e bombom Prestígio.</p><span>A partir de R$ 21,50</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Turbinado Paçoca Cremosa', 21.00)"><img src="img/Açaí paçoca.jpg" alt="Açaí Paçoca"><div class="item-info"><h4>Turbinado Paçoca Cremosa</h4><p>Açaí, creme de paçoca, paçoca esfarelada e amendoim.</p><span>A partir de R$ 21,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Turbinado de Nutella', 20.00)"><img src="img/Açaí nutella.jpg" alt="Açaí Turbinado de Nutella"><div class="item-info"><h4>Turbinado de Nutella</h4><p>Açaí, Nutella, leite em pó + 1 fruta + 1 cobertura.</p><span>A partir de R$ 20,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Turbinado de Óreo', 17.50)"><img src="img/açaia oreo.jpg" alt="Açaí Turbinado de Óreo"><div class="item-info"><h4>Turbinado de Óreo</h4><p>Açaí, creme de Óreo, leite em pó e pedaços de Óreo.</p><span>A partir de R$ 17,50</span></div><button class="add-btn">+</button></div></section>
+            <section class="menu-category" id="monte-o-seu"><h3>Monte o Seu Açaí</h3><div class="menu-item" onclick="openModal('Açaí Tradicional 300ml', 12.00)"><img src="img/monte o seu.jpg" alt="Açaí 300ml"><div class="item-info"><h4>Açaí Tradicional 300ml</h4><p>Escolha seus acompanhamentos favoritos e monte como quiser!</p><span>A partir de R$ 12,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Açaí Tradicional 500ml', 16.00)"><img src="img/monte o seu.jpg" alt="Açaí 500ml"><div class="item-info"><h4>Açaí Tradicional 500ml</h4><p>Mais espaço para mais delícias! Monte seu copo de 500ml.</p><span>A partir de R$ 16,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Açaí Tradicional 700ml', 20.00)"><img src="img/monte o seu.jpg" alt="Açaí 700ml"><div class="item-info"><h4>Açaí Tradicional 700ml</h4><p>Para os apaixonados por açaí! Monte seu copo de 700ml.</p><span>A partir de R$ 20,00</span></div><button class="add-btn">+</button></div></section>
+            <section class="menu-category" id="barcas"><h3>Barcas de Açaí</h3><div class="menu-item" onclick="openModal('Barca de Açaí Média', 45.00)"><img src="img/barca media.jpg" alt="Barca Média"><div class="item-info"><h4>Barca de Açaí Média</h4><p>Ideal para 2 a 3 pessoas. Açaí, 4 frutas e 5 acompanhamentos.</p><span>A partir de R$ 45,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Barca de Açaí Grande', 65.00)"><img src="img/barca grande.jpg" alt="Barca Grande"><div class="item-info"><h4>Barca de Açaí Grande</h4><p>Para toda a galera! Açaí, 6 frutas e 8 acompanhamentos.</p><span>A partir de R$ 65,00</span></div><button class="add-btn">+</button></div></section>
+            <section class="menu-category" id="mousse"><h3>Açaí com Mousse</h3><div class="menu-item" onclick="openModal('Açaí com Mousse de Morango', 16.50)"><img src="img/Açaí com Mousse de Morango.jpg" alt="Açaí com Mousse de Morango"><div class="item-info"><h4>Açaí com Mousse de Morango</h4><p>Delicioso açaí com mousse de morango no capricho.</p><span>A partir de R$ 16,50</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Açaí com Mousse de Maracujá', 16.50)"><img src="img/açai mousse de maracuja.jpg" alt="Açaí com Mousse de Maracujá"><div class="item-info"><h4>Açaí com Mousse de Maracujá</h4><p>A combinação perfeita do açaí com o azedinho do maracujá.</p><span>A partir de R$ 16,50</span></div><button class="add-btn">+</button></div></section>
+            <section class="menu-category" id="vitaminas"><h3>Vitaminas</h3><div class="menu-item" onclick="openModal('Vitamina de Açaí Pura', 8.50)"><img src="img/vitamina açai.jpg" alt="Vitamina de Açaí Pura"><div class="item-info"><h4>Vitamina de Açaí Pura</h4><p>Açaí batido com leite condensado.</p><span>R$ 8,50</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Vitamina de Açaí com Banana', 10.50)"><img src="img/vitamina açai.jpg  " alt="Vitamina de Açaí com Banana"><div class="item-info"><h4>Vitamina de Açaí com Banana</h4><p>Açaí batido com banana e leite condensado.</p><span>R$ 10,50</span></div><button class="add-btn">+</button></div></section>
+            <section class="menu-category" id="bebidas"><h3>Bebidas</h3><div class="menu-item" onclick="openModal('Água Mineral', 3.00, false)"><img src="img/garrafa dagua.jpg" alt="Água Mineral"><div class="item-info"><h4>Água Mineral</h4><p>Garrafa 500ml, com ou sem gás.</p><span>R$ 3,00</span></div><button class="add-btn">+</button></div><div class="menu-item" onclick="openModal('Refrigerante Lata', 5.00, false)"><img src="img/refri.jpg" alt="Refrigerante Lata"><div class="item-info"><h4>Refrigerante Lata</h4><p>Lata 350ml, diversos sabores.</p><span>R$ 5,00</span></div><button class="add-btn">+</button></div></section>
+        </div>
+    </main>
+
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <img src="https://via.placeholder.com/150x150.png?text=Açaí" alt="Produto" class="modal-img">
+            <h3 id="modal-product-name">Nome do Produto</h3>
+            <p class="modal-price" id="modal-product-price">R$ 0,00</p>
+            <div id="modal-options">
+                <div class="options-group"><h4>Frutas</h4><label><input type="checkbox" name="extra" value="0" data-text="Banana"> Banana (Grátis)</label><label><input type="checkbox" name="extra" value="2.50" data-text="Morango"> Morango (+ R$ 2,50)</label><label><input type="checkbox" name="extra" value="2.50" data-text="Kiwi"> Kiwi (+ R$ 2,50)</label><label><input type="checkbox" name="extra" value="2.00" data-text="Uva"> Uva (+ R$ 2,00)</label></div>
+                <div class="options-group"><h4>Cremes e Caldas</h4><label><input type="checkbox" name="extra" value="0" data-text="Leite Condensado"> Leite Condensado (Grátis)</label><label><input type="checkbox" name="extra" value="6.00" data-text="Creme de Avelã (Nutella)"> Creme de Avelã (Nutella) (+ R$ 6,00)</label><label><input type="checkbox" name="extra" value="5.00" data-text="Creme de Ninho"> Creme de Ninho (+ R$ 5,00)</label><label><input type="checkbox" name="extra" value="4.00" data-text="Doce de Leite"> Doce de Leite (+ R$ 4,00)</label><label><input type="checkbox" name="extra" value="2.00" data-text="Cobertura de Chocolate"> Cobertura de Chocolate (+ R$ 2,00)</label><label><input type="checkbox" name="extra" value="2.00" data-text="Cobertura de Morango"> Cobertura de Morango (+ R$ 2,00)</label><label><input type="checkbox" name="extra" value="2.50" data-text="Mel"> Mel (+ R$ 2,50)</label></div>
+                <div class="options-group"><h4>Acréscimos</h4><label><input type="checkbox" name="extra" value="0" data-text="Leite em pó"> Leite em pó (Grátis)</label><label><input type="checkbox" name="extra" value="4.00" data-text="Ovo Maltine"> Ovo Maltine (+ R$ 4,00)</label><label><input type="checkbox" name="extra" value="2.50" data-text="Granola"> Granola (+ R$ 2,50)</label><label><input type="checkbox" name="extra" value="1.50" data-text="Paçoca"> Paçoca (+ R$ 1,50)</label><label><input type="checkbox" name="extra" value="2.00" data-text="Amendoim"> Amendoim (+ R$ 2,00)</label><label><input type="checkbox" name="extra" value="2.00" data-text="Aveia"> Aveia (+ R$ 2,00)</label><label><input type="checkbox" name="extra" value="3.00" data-text="Disqueti / M&M's"> Disqueti / M&M's (+ R$ 3,00)</label></div>
+                <div class="options-group"><h4>Chocolates</h4><label><input type="checkbox" name="extra" value="4.50" data-text="Pedaços de KitKat"> Pedaços de KitKat (+ R$ 4,50)</label><label><input type="checkbox" name="extra" value="4.00" data-text="Pedaços de Bis"> Pedaços de Bis (+ R$ 4,00)</label><label><input type="checkbox" name="extra" value="4.50" data-text="Bombom Ouro Branco"> Bombom Ouro Branco (+ R$ 4,50)</label></div>
+            </div>
+            <button class="add-to-cart-btn" onclick="addToCart()">Adicionar ao carrinho - <span id="modal-total-price">R$ 0,00</span></button>
+        </div>
+    </div>
+
+    <section id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Meu Carrinho</h3>
+            <button id="close-cart-btn" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="cart-empty-message">Seu carrinho está vazio.</p>
+        </div>
+        
+        <div class="cart-customer-info">
+            <div class="info-group">
+                <label for="customer-name">Seu Nome:</label>
+                <input type="text" id="customer-name" placeholder="Digite seu nome aqui">
+            </div>
+
+            <div id="delivery-address-form">
+                 <p>Endereço de Entrega:</p>
+                 <div class="info-group"><label for="address-street">Rua / Avenida:</label><input type="text" id="address-street" placeholder="Ex: Rua das Flores"></div>
+                 <div class="info-group"><label for="address-number">Número:</label><input type="text" id="address-number" placeholder="Ex: 123"></div>
+                 <div class="info-group"><label for="address-neighborhood">Bairro:</label><input type="text" id="address-neighborhood" placeholder="Ex: Centro"></div>
+                 <div class="info-group"><label for="address-reference">Referência (Opcional):</label><input type="text" id="address-reference" placeholder="Ex: Perto do mercado"></div>
+            </div>
+
+            <div class="info-group">
+                <p>Forma de Pagamento:</p>
+                <div class="payment-options">
+                    <div class="payment-option">
+                        <input type="radio" id="pix" name="payment" value="PIX" checked>
+                        <label for="pix">PIX</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="debito" name="payment" value="Cartão de Débito">
+                        <label for="debito">Débito</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="credito" name="payment" value="Cartão de Crédito">
+                        <label for="credito">Crédito</label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button id="finalize-order-btn" class="finalize-order-btn" disabled>Finalizar Pedido</button>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
